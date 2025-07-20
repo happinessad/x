@@ -46,7 +46,7 @@ window.eaglercraftXOpts = {
         container: "game_frame",
         worldsDB: "worlds",
         servers: [
-                 addr: "wss://messcraft.ovh/", name: "MessCraft 1.12.2" }, { addr: "wss://x.eternalcraft.eu.org/", name: "MessCraftX" },
+                 { addr: "wss://messcraft.ovh/", name: "MessCraft 1.12.2" }, { addr: "wss://x.eternalcraft.eu.org/", name: "MessCraftX" },
         ],
         relays: [
                 { addr: "wss://relay.deev.is/", comment: "lax1dude relay #1", primary: relayId == 0 },
